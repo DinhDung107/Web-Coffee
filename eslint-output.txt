@@ -1,0 +1,168 @@
+
+D:\web\saigon-coffee\download_mp3.mjs
+  3:8  warning  'https' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\web\saigon-coffee\make-admin.js
+  1:18  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+D:\web\saigon-coffee\src\app\(admin)\dashboard\page.tsx
+   41:28  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+   91:14  warning  'error' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+  119:14  warning  'error' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+  200:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+D:\web\saigon-coffee\src\app\(auth)\register\page.tsx
+  44:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\app\(user)\history\page.tsx
+  29:17  warning  'session' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  74:14  warning  'error' is defined but never used             @typescript-eslint/no-unused-vars
+
+D:\web\saigon-coffee\src\app\api\auth\[...nextauth]\route.ts
+  48:32  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  49:34  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  50:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  67:14  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\app\api\orders\route.ts
+  34:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  49:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\app\api\products\[id]\route.ts
+   9:53  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  12:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  34:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  41:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  44:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  59:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\app\api\products\route.ts
+  13:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  23:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  47:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\app\api\register\route.ts
+  32:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\app\api\user\orders\[id]\route.ts
+   9:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  12:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  23:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  47:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\app\api\user\orders\route.ts
+  11:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  17:64  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  19:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\components\AmbientSound.tsx
+   4:24  warning  'Play' is defined but never used     @typescript-eslint/no-unused-vars
+   4:30  warning  'Volume2' is defined but never used  @typescript-eslint/no-unused-vars
+   4:39  warning  'VolumeX' is defined but never used  @typescript-eslint/no-unused-vars
+  42:14  warning  'err' is defined but never used      @typescript-eslint/no-unused-vars
+
+D:\web\saigon-coffee\src\components\CartSidebar.tsx
+  3:17  warning  'useState' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\web\saigon-coffee\src\components\Header.tsx
+  74:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  77:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\components\Hero.tsx
+  18:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  23:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\components\InstagramFeed.tsx
+  30:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @next/next/no-img-element
+  45:76  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+D:\web\saigon-coffee\src\components\InstagramFeed.tsx:45:76
+  43 |               <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/60 to-transparent block opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+  44 |                 <div className="flex items-center gap-4 text-white text-sm font-bold">
+> 45 |                   <span className="flex items-center gap-1">❤️ {Math.floor(Math.random() * 800) + 100}</span>
+     |                                                                            ^^^^^^^^^^^^^ Cannot call impure function
+  46 |                   <span className="flex items-center gap-1">💬 {Math.floor(Math.random() * 50) + 5}</span>
+  47 |                 </div>
+  48 |               </div>  react-hooks/purity
+  46:76  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+D:\web\saigon-coffee\src\components\InstagramFeed.tsx:46:76
+  44 |                 <div className="flex items-center gap-4 text-white text-sm font-bold">
+  45 |                   <span className="flex items-center gap-1">❤️ {Math.floor(Math.random() * 800) + 100}</span>
+> 46 |                   <span className="flex items-center gap-1">💬 {Math.floor(Math.random() * 50) + 5}</span>
+     |                                                                            ^^^^^^^^^^^^^ Cannot call impure function
+  47 |                 </div>
+  48 |               </div>
+  49 |             </a>                                                                                                                                                                            react-hooks/purity
+
+D:\web\saigon-coffee\src\components\Menu.tsx
+   29:46  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+   31:52  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+   40:43  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+   54:28  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  183:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+D:\web\saigon-coffee\src\components\OrderForm.tsx
+   74:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  130:71  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  136:71  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\components\Story.tsx
+  54:98  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+D:\web\saigon-coffee\src\components\Testimonials.tsx
+  85:21  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  85:30  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+D:\web\saigon-coffee\src\context\CartContext.tsx
+  35:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\web\saigon-coffee\src\context\CartContext.tsx:35:9
+  33 |       const savedCart = localStorage.getItem('saigon-coffee-cart');
+  34 |       if (savedCart) {
+> 35 |         setCart(JSON.parse(savedCart));
+     |         ^^^^^^^ Avoid calling setState() directly within an effect
+  36 |       }
+  37 |     } catch (error) {
+  38 |       console.error("Lỗi đọc giỏ hàng cũ:", error);  react-hooks/set-state-in-effect
+
+D:\web\saigon-coffee\src\context\LanguageContext.tsx
+  20:7   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\web\saigon-coffee\src\context\LanguageContext.tsx:20:7
+  18 |     const saved = localStorage.getItem('saigon-coffee-lang') as Language;
+  19 |     if (saved && (saved === 'vi' || saved === 'en')) {
+> 20 |       setLanguageState(saved);
+     |       ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  21 |     }
+  22 |   }, []);
+  23 |  react-hooks/set-state-in-effect
+  31:17  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\src\lib\db.ts
+  12:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  15:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\web\saigon-coffee\test-db.js
+  1:18  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+✖ 63 problems (50 errors, 13 warnings)
+
